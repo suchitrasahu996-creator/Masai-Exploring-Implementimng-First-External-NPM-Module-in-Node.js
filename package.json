@@ -1,0 +1,24 @@
+{
+  "name": "masai-exploring-implementimng-first-external-npm-module-in-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suchitrasahu996-creator/Masai-Exploring-Implementimng-First-External-NPM-Module-in-Node.js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/suchitrasahu996-creator/Masai-Exploring-Implementimng-First-External-NPM-Module-in-Node.js/issues"
+  },
+  "homepage": "https://github.com/suchitrasahu996-creator/Masai-Exploring-Implementimng-First-External-NPM-Module-in-Node.js#readme",
+  "dependencies": {
+    "boxen": "^5.1.2"
+  }
+}
